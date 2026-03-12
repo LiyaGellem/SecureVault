@@ -2,7 +2,7 @@
 
 A cybersecurity-focused password manager built in Java, demonstrating real-world security concepts including AES-256 encryption, SHA-256 hashing with salt, and k-anonymity breach detection.
 
-> Built by Liya Gellem — Final Year Diploma Student, Tshwane University of Technology
+> Built by Liyabona Meyeliseli — Final Year Diploma Student, Tshwane University of Technology
 
 ---
 
@@ -88,7 +88,7 @@ securevault/
 
 ## 👨‍💻 Author
 
-**Liya Gellem**
+**Liyabona Meyeliseli**
 Final Year Diploma in ICT — Tshwane University of Technology (TUT)
 GitHub: https://github.com/LiyaGellem
 
